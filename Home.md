@@ -1,7 +1,7 @@
 # Goal
-There are thousands of volunteers taking part in producing the Midburn events.
-These includes medical, construction, and self policing teams.
-This project aims at creating a volunteer management system that would be used before and during the event to manage the volunteering shifts.
+Thousands of volunteers take part in producing the annual Midburn event.
+These include medical, construction, self policing & gate keeping teams. 
+This project aims at creating a volunteer management service that would be used before and during the event to manage the volunteering shifts.
 
 # Technology
 * Server  - Node & MongoDB on the server side hosted on AWS
@@ -10,7 +10,7 @@ This project aims at creating a volunteer management system that would be used b
 
 # Participating
 
-Some important rebding material:
+Some important reading material:
 1. Stories: https://docs.google.com/document/d/1XGR-TZWuiSn8AjHG-DPb-Sv1iuov3S7Qsn555kOJ1Ic/edit#
 
 2. Prototype: http://d6cviw.axshare.com
