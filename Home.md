@@ -1,6 +1,16 @@
-Welcome to the volunteers wiki!
+# Goal
+There are thousands of volunteers taking part in producing the Midburn events.
+These includes medical, construction, and self policing teams.
+This project aims at creating a volunteer management system that would be used before and during the event to manage the volunteering shifts.
 
-Some important reading material:
+# Technology
+* Server  - Node & MongoDB on the server side hosted on AWS
+* Client - React et al.
+* Ecosystem - this module relies on the Midburn/Spark module as identity provider
+
+# Participating
+
+Some important rebding material:
 1. Stories: https://docs.google.com/document/d/1XGR-TZWuiSn8AjHG-DPb-Sv1iuov3S7Qsn555kOJ1Ic/edit#
 
 2. Prototype: http://d6cviw.axshare.com
