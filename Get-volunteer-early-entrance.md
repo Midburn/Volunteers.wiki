@@ -1,4 +1,4 @@
-API is **VOLUNTEERS_BASED_URL**//api/v1/public/volunteers/getEarlyEntrance?userEmail=_USER_PROFILE_EMAIL_
+API is **VOLUNTEERS_BASED_URL**/api/v1/public/volunteers/getEarlyEntrance?userEmail=_USER_PROFILE_EMAIL_
 
 ***
 
